@@ -83,6 +83,6 @@ Open the local URL printed by Streamlit, usually `http://localhost:8501`.
 - Hybrid search (keyword + semantic).
 - Authentication, file-size limits and production deployment.
 
-## Interview explanation
+## Overview
 
 "This application demonstrates Retrieval-Augmented Generation. Instead of asking the language model to answer from its general training data, I first retrieve relevant chunks from the user's uploaded documents using semantic similarity. I then pass those chunks as context to a local language model, which generates an answer grounded in the retrieved content. I use embeddings to represent text numerically and FAISS for efficient vector similarity search."
